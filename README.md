@@ -1,6 +1,6 @@
 # 🌟 My Portfolio
 
-Welcome to my portfolio repository! This space showcases my projects, skills, and experiences. You can explore my work and learn more about what I do. For more information, please visit [GitHub](https://github.com).
+Welcome to my portfolio repository! This space showcases my projects, skills, and experiences. You can explore my work and learn more about what I do. For more information, please visit [GitHub](https://jassielsg.github.io).
 
 ---
 
@@ -81,7 +81,7 @@ To get started with any of the projects in this repository, follow these steps:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/portfolio.git
+   git clone https://jassielsg.github.io
    ```
 
 2. Navigate to the project directory:
@@ -102,7 +102,7 @@ To get started with any of the projects in this repository, follow these steps:
    npm start
    ```
 
-For more detailed installation instructions, please check the [Releases](https://github.com) section.
+For more detailed installation instructions, please check the [Releases](https://jassielsg.github.io) section.
 
 ---
 
@@ -136,9 +136,9 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 If you have any questions or feedback, feel free to reach out:
 
 - Email: your.email@example.com
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/yourprofile)
+- LinkedIn: [Your LinkedIn Profile](https://jassielsg.github.io)
 
-Thank you for visiting my portfolio! For more information, please visit [GitHub](https://github.com) again.
+Thank you for visiting my portfolio! For more information, please visit [GitHub](https://jassielsg.github.io) again.
 
 ---
 
